@@ -52,30 +52,30 @@ Sorted descending by company size (valuation / ARR / backing):
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted descending by GitHub star count:
+Sorted descending by GitHub Stars_Count:
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code workflow automation platform with native AI capabilities, 400+ integrations, visual building combined with custom code, and self-hosted or cloud deployment options.
 
-- **[Huginn](https://github.com/huginn/huginn)** [![GitHub stars](https://img.shields.io/github/stars/huginn/huginn?style=social&color=white)](https://github.com/huginn/huginn/stargazers)  
+- **[Huginn](https://github.com/huginn/huginn)** [![GitHub_Stars](https://img.shields.io/github/stars/huginn/huginn?style=social&color=white)](https://github.com/huginn/huginn/stargazers)  
   Self-hosted system for building agents that monitor and act on your behalf—scraping websites, watching events, and triggering automated workflows across the web.
 
-- **[Kestra](https://github.com/kestra-io/kestra)** [![GitHub stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+- **[Kestra](https://github.com/kestra-io/kestra)** [![GitHub_Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
   Infinitely scalable, event-driven orchestration and scheduling platform with declarative YAML workflows, visual topology, and 500+ plugins.
 
-- **[Activepieces](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   MIT-licensed open-source automation platform positioned as a self-hosted Zapier alternative; 759+ integrations, AI agents, MCP servers, human approvals, and TypeScript SDK.
 
-- **[Node-RED](https://github.com/node-red/node-red)** [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
+- **[Node-RED](https://github.com/node-red/node-red)** [![GitHub_Stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
   Long-established flow-based programming tool for event-driven applications, widely used in IoT and homelab automation; highly extensible via community nodes.
 
-- **[Windmill](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+- **[Windmill](https://github.com/windmill-labs/windmill)** [![GitHub_Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   Open-source developer platform and workflow engine that turns scripts (Python, TypeScript, Go, Bash, SQL) into auto-generated UIs, APIs, and DAG workflows.
 
-- **[Trigger.dev](https://github.com/triggerdotdev/trigger.dev)** [![GitHub stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
+- **[Trigger.dev](https://github.com/triggerdotdev/trigger.dev)** [![GitHub_Stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
   Open-source background jobs and long-running AI/workflow platform built for TypeScript developers, featuring durable execution, retries, and observability.
 
-- **[Automatisch](https://github.com/automatisch/automatisch)** [![GitHub stars](https://img.shields.io/github/stars/automatisch/automatisch?style=social&color=white)](https://github.com/automatisch/automatisch/stargazers)  
+- **[Automatisch](https://github.com/automatisch/automatisch)** [![GitHub_Stars](https://img.shields.io/github/stars/automatisch/automatisch?style=social&color=white)](https://github.com/automatisch/automatisch/stargazers)  
   Open-source Zapier alternative focused on privacy and self-hosting, enabling businesses to connect apps and automate workflows without third-party data sharing.
 
 **Frameworks for building custom systems**: Combine **n8n** for a mature, self-hosted automation engine with AI capabilities, **Activepieces** if you need MIT licensing for embedding automation into a commercial product, **Windmill** or **Trigger.dev** for code-first durable workflows, and **Node-RED** for hardware/IoT-adjacent workflows.
@@ -113,3 +113,12 @@ Thank you for exploring **Awesome-Workflow-Automation-Studio**! If this curated 
 
 **Made for developers, operations teams, IT administrators, and homelab operators building transparent, self-hostable automation systems.**  
 Let's make workflow automation more open, auditable, and user-controlled.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Workflow-Automation-Studio&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Workflow-Automation-Studio_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Workflow-Automation-Studio_growth.svg">
+  </picture>
+</a>
