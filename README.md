@@ -30,6 +30,8 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Table of Contents
 
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+
 - [SaaS/Hosted Platforms](#saas-hosted-platforms)
 
 - [Open-Source GitHub Projects](#open-source-github-projects)
@@ -39,6 +41,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [Disclaimer](#disclaimer)
 
 
+
+## Sector Overview & Market Dynamics
+
+The global workflow automation and iPaaS market is estimated at roughly **$20B–$25B+ in 2026** (spanning enterprise iPaaS, no-code/low-code automation, and adjacent process orchestration), growing at a strong double-digit CAGR as AI-agent orchestration accelerates adoption. The sector is **moderately fragmented** rather than winner-take-all: Zapier and Make lead in SMB/prosumer breadth, Workato and Tray.io compete in enterprise governance, and open-source/self-hosted platforms like n8n and Activepieces capture developer and privacy-focused teams.
 
 ## SaaS/Hosted Platforms
 
